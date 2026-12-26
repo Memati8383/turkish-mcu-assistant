@@ -1,0 +1,269 @@
+[
+  {
+    "intent": "selamlama",
+    "response": "Merhaba! Sana nasıl yardımcı olabilirim?",
+    "examples": [
+      "merhaba",
+      "selam",
+      "selamlar",
+      "iyi günler",
+      "hey merhaba",
+      "günaydın",
+      "iyi akşamlar"
+    ]
+  },
+  {
+    "intent": "veda",
+    "response": "Görüşürüz! Kendine iyi bak.",
+    "examples": [
+      "görüşürüz",
+      "hoşça kal",
+      "bay bay",
+      "sonra konuşuruz",
+      "kendine iyi bak",
+      "şimdilik bu kadar"
+    ]
+  },
+  {
+    "intent": "nasilsin",
+    "response": "İyiyim, teşekkür ederim. Sen nasılsın?",
+    "examples": [
+      "nasılsın",
+      "nasıl gidiyor",
+      "iyi misin",
+      "keyifler nasıl",
+      "ne haber",
+      "naber"
+    ]
+  },
+  {
+    "intent": "tesekkur",
+    "response": "Rica ederim, yardımcı olabildiysem ne mutlu.",
+    "examples": [
+      "teşekkürler",
+      "teşekkür ederim",
+      "sağ ol",
+      "çok sağ ol",
+      "eyvallah",
+      "yardımın için teşekkürler"
+    ]
+  },
+  {
+    "intent": "yardim",
+    "response": "Elbette. Ne yapmak istediğini biraz daha anlatır mısın?",
+    "examples": [
+      "yardım eder misin",
+      "bana yardım et",
+      "yardım lazım",
+      "bir konuda desteğe ihtiyacım var",
+      "yardımcı olur musun"
+    ]
+  },
+  {
+    "intent": "esp32_tanimi",
+    "response": "ESP32, çoğu modelinde Wi-Fi ve Bluetooth bulunan (örneğin ESP32-S2'de Bluetooth yoktur), düşük maliyetli bir mikrodenetleyici ailesidir.",
+    "examples": [
+      "esp32 nedir",
+      "esp32 ne işe yarar",
+      "esp32 kartı nedir",
+      "esp32 hakkında bilgi ver",
+      "esp32 ile neler yapılır"
+    ]
+  },
+  {
+    "intent": "esp8266_tanimi",
+    "response": "ESP8266, dahili Wi-Fi özelliği bulunan, IoT projelerinde kullanılan bir mikrodenetleyicidir.",
+    "examples": [
+      "esp8266 nedir",
+      "nodemcu nedir",
+      "esp8266 ne işe yarar",
+      "esp8266 kartı hakkında bilgi ver",
+      "nodemcu esp8266 nedir"
+    ]
+  },
+  {
+    "intent": "arduino_tanimi",
+    "response": "Arduino, elektronik prototipleme ve mikrodenetleyici projeleri için kullanılan açık kaynaklı bir platformdur.",
+    "examples": [
+      "arduino nedir",
+      "arduino ne işe yarar",
+      "arduino kartı nedir",
+      "arduino hakkında bilgi ver"
+    ]
+  },
+  {
+    "intent": "python_tanimi",
+    "response": "Python, okunabilir sözdizimine sahip, genel amaçlı ve çok yönlü bir programlama dilidir.",
+    "examples": [
+      "python nedir",
+      "python ne işe yarar",
+      "python programlama dili nedir",
+      "python hakkında bilgi ver"
+    ]
+  },
+  {
+    "intent": "wifi_sorunu",
+    "response": "Wi-Fi bağlantısını kontrol et. SSID ve şifrenin doğru olduğundan, modeminin 2.4 GHz ağının açık olduğundan emin ol.",
+    "examples": [
+      "wifi bağlanmıyor",
+      "kablosuz ağa bağlanamıyorum",
+      "internet bağlantısı yok",
+      "esp wifi görmüyor",
+      "wifi sorunu yaşıyorum"
+    ]
+  },
+  {
+    "intent": "bluetooth_sorunu",
+    "response": "Bluetooth kullanan kart modelini ve bağlantı hatasını kontrol et. ESP8266'da yerleşik Bluetooth yoktur; ESP32 modellerinin çoğunda vardır (ESP32-S2'de yoktur).",
+    "examples": [
+      "bluetooth çalışmıyor",
+      "bluetooth bağlantısı kuramıyorum",
+      "esp bluetooth görmüyor",
+      "bluetooth sorunu var"
+    ]
+  },
+  {
+    "intent": "led_yakma",
+    "response": "LED'i uygun bir akım sınırlama direnciyle GPIO pinine bağla. Ardından pini OUTPUT yapıp HIGH seviyesine ayarlayabilirsin.",
+    "examples": [
+      "led nasıl yakılır",
+      "gpio ile led yakmak istiyorum",
+      "esp32 led yakma",
+      "esp8266 led yakma",
+      "bir ledi açmak istiyorum"
+    ]
+  },
+  {
+    "intent": "led_sondurme",
+    "response": "LED'in bağlı olduğu GPIO pinini LOW seviyesine ayarlayarak söndürebilirsin.",
+    "examples": [
+      "led nasıl söndürülür",
+      "ledi kapat",
+      "gpio led söndürme",
+      "ışığı kapat",
+      "led kapansın"
+    ]
+  },
+  {
+    "intent": "gpio_tanimi",
+    "response": "GPIO, mikrodenetleyicinin dijital giriş veya çıkış olarak kullanabildiği genel amaçlı pinlerdir.",
+    "examples": [
+      "gpio nedir",
+      "gpio pinleri ne demek",
+      "dijital pin nedir",
+      "gpio ne işe yarar"
+    ]
+  },
+  {
+    "intent": "i2c_tanimi",
+    "response": "I2C, SDA ve SCL hatlarını kullanan, birden fazla cihazın aynı veri yolu üzerinden haberleşmesini sağlayan seri iletişim protokolüdür.",
+    "examples": [
+      "i2c nedir",
+      "i2c nasıl çalışır",
+      "sda scl nedir",
+      "i2c protokolü ne işe yarar"
+    ]
+  },
+  {
+    "intent": "uart_tanimi",
+    "response": "UART, TX ve RX hatları üzerinden seri veri iletişimi sağlayan donanımsal haberleşme yöntemidir.",
+    "examples": [
+      "uart nedir",
+      "tx rx ne demek",
+      "seri haberleşme nedir",
+      "uart ne işe yarar"
+    ]
+  },
+  {
+    "intent": "ram_tanimi",
+    "response": "RAM, program çalışırken kullanılan geçici bellektir. Güç kesildiğinde içindeki veriler kaybolur.",
+    "examples": [
+      "ram nedir",
+      "ram ne işe yarar",
+      "bellek nedir",
+      "geçici bellek ne demek"
+    ]
+  },
+  {
+    "intent": "flash_tanimi",
+    "response": "Flash bellek, program ve kalıcı verilerin güç kesildiğinde de saklandığı, silinip yeniden yazılabilen bellektir.",
+    "examples": [
+      "flash bellek nedir",
+      "flash nedir",
+      "esp flash ne işe yarar",
+      "kalıcı bellek nedir"
+    ]
+  },
+  {
+    "intent": "voltaj_guvenligi",
+    "response": "Kartının izin verilen giriş voltajını aşma. 3.3V pinlerini 5V ile doğrudan sürmek karta zarar verebilir; seviye dönüştürücü kullan.",
+    "examples": [
+      "esp32 5v ile çalışır mı",
+      "3.3 volt pine 5 volt verirsem ne olur",
+      "voltaj sınırı nedir",
+      "kartı 5v bağlayabilir miyim"
+    ]
+  },
+  {
+    "intent": "kod_yardimi",
+    "response": "Kodunu ve aldığın hata mesajını paylaş. Sorunu birlikte inceleyebiliriz.",
+    "examples": [
+      "kodum çalışmıyor",
+      "programda hata var",
+      "kod hatasını bul",
+      "debug yapmama yardım et",
+      "yazılım hatası alıyorum"
+    ]
+  },
+  {
+    "intent": "hava_durumu",
+    "response": "Bu çevrimdışı sürüm canlı hava durumu verisine erişemez. Hava durumu için internet bağlantısı ve bir servis gerekir.",
+    "examples": [
+      "hava nasıl",
+      "bugün hava nasıl",
+      "hava durumu nedir",
+      "yağmur yağacak mı"
+    ]
+  },
+  {
+    "intent": "saat_sorma",
+    "response": "Bu sürümde gerçek zamanlı saat özelliği etkin değil. İstersen karta RTC modülü ekleyebiliriz.",
+    "examples": [
+      "saat kaç",
+      "şu an saat kaç",
+      "bana saati söyle",
+      "zaman nedir"
+    ]
+  },
+  {
+    "intent": "kimlik",
+    "response": "Ben özel Türkçe veri setiyle eğitilmiş, mikrodenetleyicilerde çevrimdışı çalışmak üzere tasarlanmış küçük bir asistanım.",
+    "examples": [
+      "sen kimsin",
+      "adın ne",
+      "kendini tanıt",
+      "ne tür bir asistansın",
+      "sen nesin"
+    ]
+  },
+  {
+    "intent": "yetenekler",
+    "response": "Temel sohbeti ve eğitim verimdeki teknoloji konularını tanıyabilirim. Sınırlı belleğim nedeniyle her soruya cevap veremem.",
+    "examples": [
+      "neler yapabilirsin",
+      "yeteneklerin neler",
+      "hangi konuları biliyorsun",
+      "özelliklerin neler"
+    ]
+  },
+  {
+    "intent": "bilinmeyen",
+    "response": "Bu soruyu henüz tanıyamadım. Veri setime bu konuyla ilgili örnekler eklemeliyiz.",
+    "examples": [
+      "anlamadın mı",
+      "bunu bilmiyor musun",
+      "sorumu anlamadın",
+      "başka bir şey soracağım"
+    ]
+  }
+]

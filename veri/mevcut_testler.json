@@ -1,0 +1,154 @@
+{
+  "aciklama": "Orijinal test_stress.py cümleleri ve görev metnindeki hata örnekleri. Eğitim/dev verisine girmez (veri_kontrol.py denetler). Beklentiler eğitimden önce yazıldı.",
+  "normalizasyon": [
+    "Merhaba",
+    "İSTANBUL'da hava nasıl?",
+    "Iğdır ığdır",
+    "ÇĞİÖŞÜ çğıöşü",
+    "ESP32 NEDİR",
+    "teşekkür ederim!!!",
+    "  çok   boşluklu  ",
+    "ğğğğğ",
+    "12345",
+    "",
+    "!!!",
+    "a"
+  ],
+  "yazim_hatasi": [
+    [
+      "merhba",
+      "selamlama"
+    ],
+    [
+      "selamm",
+      "selamlama"
+    ],
+    [
+      "nasilsn",
+      "nasilsin"
+    ],
+    [
+      "tesekur",
+      "tesekkur"
+    ],
+    [
+      "yardm",
+      "yardim"
+    ],
+    [
+      "esp32 nedr",
+      "esp32_tanimi"
+    ],
+    [
+      "ardino nedir",
+      "arduino_tanimi"
+    ],
+    [
+      "pythn nedir",
+      "python_tanimi"
+    ],
+    [
+      "wfi baglanmiyor",
+      "wifi_sorunu"
+    ],
+    [
+      "led nasl yakilir",
+      "led_yakma"
+    ]
+  ],
+  "kapsam_disi": [
+    "raspberry pi nedir",
+    "stm32 nedir",
+    "javascript nedir",
+    "5g nedir",
+    "kuantum bilgisayar nedir",
+    "android nedir"
+  ],
+  "kisa": [
+    "hi",
+    "ok",
+    "ne",
+    "?",
+    "a",
+    "  ",
+    "!!!",
+    "123",
+    "0"
+  ],
+  "karisik": [
+    [
+      "merhaba, esp32 nedir?",
+      [
+        "selamlama",
+        "esp32_tanimi"
+      ]
+    ],
+    [
+      "teşekkürler ama wifi bağlanmıyor",
+      [
+        "wifi_sorunu",
+        "tesekkur"
+      ]
+    ],
+    [
+      "led yakma değil söndürme",
+      [
+        "led_sondurme"
+      ]
+    ],
+    [
+      "esp32 bluetooth çalışmıyor",
+      [
+        "bluetooth_sorunu"
+      ]
+    ],
+    [
+      "sen kimsin ve esp32 nedir",
+      [
+        "kimlik",
+        "esp32_tanimi"
+      ]
+    ],
+    [
+      "adın ne, wifi bağlanmıyor",
+      [
+        "kimlik",
+        "wifi_sorunu"
+      ]
+    ]
+  ],
+  "hata_ornekleri": [
+    [
+      "esp32 5v ile çalışır mı",
+      "voltaj_guvenligi"
+    ],
+    [
+      "ledi aç",
+      "led_yakma"
+    ],
+    [
+      "ışığı aç",
+      "led_yakma"
+    ],
+    [
+      "led yakma değil söndürme",
+      "led_sondurme"
+    ],
+    [
+      "gpio pinine 5v bağlarsam yanar mı",
+      "voltaj_guvenligi"
+    ],
+    [
+      "bitcoin alayım mı",
+      "bilinmiyor"
+    ],
+    [
+      "kapıyı kilitle",
+      "bilinmiyor"
+    ],
+    [
+      "gpio'yu açıklar mısın",
+      "gpio_tanimi"
+    ]
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "selamlama": [
+    "slm",
+    "mrb nasılsın",
+    "hey ordamısın",
+    "iyi akşamlar dostum",
+    "günaydınlar"
+  ],
+  "veda": [
+    "kapatıyorum görüşürüz",
+    "ben kaçtım bye",
+    "iyi geceler kendine iyi bak",
+    "sonra yazarım hoşça kal",
+    "tamam sağol çıktım ben"
+  ],
+  "nasilsin": [
+    "naber nasıl gidiyor",
+    "keyfin yerinde mi",
+    "bugün nasılsın bakalım",
+    "durumlar nasıl"
+  ],
+  "tesekkur": [
+    "eyvallah çok işime yaradı",
+    "sağolasın süpersin",
+    "teşekkürler eline sağlık",
+    "çok yardımcı oldun sağol"
+  ],
+  "yardim": [
+    "ne yazmam lazım buraya",
+    "nasıl kullanabilirim seni",
+    "bana biraz yardım et",
+    "takıldım kaldım destek lazım"
+  ],
+  "esp32_tanimi": [
+    "esp32 tam olarak ne işe yarıyor",
+    "şu esp32 dedikleri kart nedir",
+    "esp 32 hakkında kısa bilgi verir misin",
+    "neden herkes esp32 kullanıyor"
+  ],
+  "esp8266_tanimi": [
+    "nodemcu esp8266 nedir",
+    "esp8266 kartı ne için kullanılır",
+    "esp 8266 hakkında özet bilgi",
+    "esp8266 ne işe yarar"
+  ],
+  "arduino_tanimi": [
+    "arduino uno dedikleri şey ne",
+    "arduino nedir kısaca anlat",
+    "arduino ne için kullanılıyor"
+  ],
+  "python_tanimi": [
+    "python dili nedir",
+    "pythonla neler yapılır",
+    "pyton ne işe yarıyor"
+  ],
+  "wifi_sorunu": [
+    "kart internete çıkmıyor",
+    "wifi şifresi doğru ama bağlanmıyo",
+    "modemden kopup duruyor esp32",
+    "kablosuz ağa bağlanamıyorum"
+  ],
+  "bluetooth_sorunu": [
+    "telefondan bluetoothla göremiyorum",
+    "bt eşleşmesi sürekli kopuyor",
+    "bluetooth açılmıyor sorun ne olabilir"
+  ],
+  "led_yakma": [
+    "lambayı yaksana",
+    "şu ledi bir aç",
+    "ışığı yak lütfen",
+    "sakın ledi kapatma",
+    "ampulü açabilir misin"
+  ],
+  "led_sondurme": [
+    "lambayı kapa",
+    "ışığı söndür artık",
+    "ledi yakma kapat",
+    "şu ışığı kapatsana",
+    "led açık kalmış söndür"
+  ],
+  "gpio_tanimi": [
+    "gpio pin ne demek",
+    "şu gpio uçları ne işe yarıyor",
+    "gpio hakkında bilgi verir misin"
+  ],
+  "i2c_tanimi": [
+    "i2c protokolü nedir",
+    "sda scl pinleri i2c mi oluyor",
+    "i2c bağlantısı nasıl çalışıyor"
+  ],
+  "uart_tanimi": [
+    "uart tx rx ne demek",
+    "uart haberleşme nedir",
+    "seri port uart ne işe yarar"
+  ],
+  "ram_tanimi": [
+    "ram belleği ne işe yarar",
+    "ram dolarsa ne olur",
+    "mcu içindeki ram nedir"
+  ],
+  "flash_tanimi": [
+    "flash bellek ne işe yarıyor",
+    "kodlar flash hafızada mı duruyor",
+    "flash memory nedir"
+  ],
+  "voltaj_guvenligi": [
+    "esp32 pinine 5 volt versem bozulur mu",
+    "3.3v yerine 5v bağlasam yanar mı",
+    "kart kaç voltla besleniyor"
+  ],
+  "kod_yardimi": [
+    "kodum derlenmiyor hata veriyor",
+    "syntax error aldım nasıl düzeltirim",
+    "şu kodda bug var yardım eder misin"
+  ],
+  "hava_durumu": [
+    "bugün yağmur yağacak mı",
+    "dışarıda hava kaç derece",
+    "yarın hava nasıl olacak"
+  ],
+  "saat_sorma": [
+    "şu an saat kaç oldu",
+    "vakti söyler misin",
+    "saat kaça geliyor"
+  ],
+  "kimlik": [
+    "sen kimsin ki",
+    "adın ne senin",
+    "kendini tanıtır mısın"
+  ],
+  "yetenekler": [
+    "neler yapabiliyorsun",
+    "bana hangi konularda yardım edebilirsin",
+    "yeteneklerin neler"
+  ],
+  "bilinmeyen": [
+    "akşama ne yemek yapsam",
+    "en iyi araba markası hangisi",
+    "dolar bugün kaç lira",
+    "beşiktaş maçı kaç kaç bitti",
+    "bana bir fıkra anlatır mısın",
+    "python dersleri için youtube kanalı öner",
+    "react mi vue mu daha iyi",
+    "istanbulda trafik nasıl",
+    "kedi maması önerir misin",
+    "şarkı sözleri yazar mısın",
+    "kilo vermek için ne yemeliyim",
+    "led ekranlı televizyon tavsiye et"
+  ]
+}
